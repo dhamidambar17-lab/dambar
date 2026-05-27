@@ -1,9 +1,0 @@
-LICENSE
-README.md
-pyproject.toml
-ale_magar_ridam.egg-info/PKG-INFO
-ale_magar_ridam.egg-info/SOURCES.txt
-ale_magar_ridam.egg-info/dependency_links.txt
-ale_magar_ridam.egg-info/top_level.txt
-awesome_math/__init__.py
-awesome_math/calculator.py
