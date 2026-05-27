@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+awesome_math/__init__.py
+awesome_math/calculator.py
+dambar_singh_dhami.egg-info/PKG-INFO
+dambar_singh_dhami.egg-info/SOURCES.txt
+dambar_singh_dhami.egg-info/dependency_links.txt
+dambar_singh_dhami.egg-info/top_level.txt
